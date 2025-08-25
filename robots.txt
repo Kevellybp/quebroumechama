@@ -7,4 +7,4 @@ Disallow: /*.php$
 
 Crawl-delay: 1
 
-Sitemap: https://www.quebroumechama.com.br/sitemap.xml
+Sitemap: https://quebroumechama.netlify.app/sitemap.xml
